@@ -1,0 +1,234 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Indie Flower", cursive;
+  background: linear-gradient(to bottom, #f5f5dc, #fffacd);
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+
+}
+
+
+/* Container */
+.container {
+  max-width: 600px;
+  margin: auto;
+  margin-top: 100px;
+  padding: 25px;
+  background-color: rgba(255, 255, 255, 0.8);
+  border: 2px dashed #8b4513;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(139, 69, 19, 0.2);
+  position: relative;
+  z-index: 1;
+}
+
+/* Title */
+.title {
+  font-family: "Great Vibes", cursive;
+  font-size: 36px;
+  color: #556b2f;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Input Section */
+.input-section {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+#task-input {
+  flex: 1;
+  padding: 12px 15px;
+  border: 1px solid #dda0dd;
+  border-radius: 10px;
+  background-color: #fffaf0;
+  font-size: 18px;
+  font-family: "Indie Flower", cursive;
+  outline: none;
+  transition: all 0.3s;
+}
+
+#task-input:focus {
+  border-color: #8b4513;
+  box-shadow: 0 0 5px rgba(139, 69, 19, 0.3);
+}
+
+#add-button {
+  padding: 12px 20px;
+  background-color: #90ee90;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 18px;
+  font-family: "Indie Flower", cursive;
+  transition: all 0.3s;
+}
+
+#add-button:hover {
+  background-color: #7cfc00;
+  transform: scale(1.05);
+}
+
+#add-button:active {
+  transform: scale(0.95);
+}
+
+.notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 12px 20px;
+  border-radius: 6px;
+  color: white;
+  z-index: 1000;
+  opacity: 0.95;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  transition: opacity 0.5s ease-in-out;
+}
+
+
+.notification.success {
+  background-color: #4caf50; 
+}
+
+.notification.info {
+  background-color: #2196f3; 
+}
+
+.notification.error {
+  background-color: #f44336; 
+}
+
+
+
+#task-counter {
+  font-size: 16px;
+  color: #556b2f;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#task-list {
+  padding:0px 7px;
+  list-style: none;
+  margin-bottom: 20px;
+  max-height: 350px;
+  overflow-y: scroll;
+  background-color:#fffacd;
+  border: 1px solid black;
+  border-radius: 8px;
+}
+
+#task-list::-webkit-scrollbar {
+  display: none;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  margin: 10px 0;
+  padding: 12px 15px;
+  background-color: #f0fff0;
+  border: 1px solid #8fbc8f;
+  border-radius: 8px;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.task-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.task-checkbox {
+  margin-right: 15px;
+  width: 20px;
+  height: 20px;
+  accent-color: #05b405;
+  cursor: pointer;
+}
+
+.task-text {
+  flex: 1;
+  font-size: 18px;
+  transition: all 0.3s;
+}
+
+.task-text-completed {
+  flex: 1;
+  text-decoration: line-through;
+  color: #a9a9a9;
+}
+
+.delete-button {
+  background-color: #ff6961;
+  color: rgb(0, 0, 0);
+  border: none;
+  margin-left: 5px;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  transition: all 0.3s;
+}
+
+.delete-button:hover {
+  background-color: #ff4500;
+  transform: scale(1.1);
+}
+
+.update-button {
+  background-color: hsl(44, 100%, 69%);
+  color: rgb(0, 0, 0);
+  border: none;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  transition: all 0.3s;
+}
+
+.update-button:hover {
+  background-color: hsl(44, 92%, 49%);;
+  transform: scale(1.1);
+}
+
+
+#clear-all {
+  background-color: #ff4500;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto 20px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: "Indie Flower", cursive;
+  transition: all 0.3s;
+}
+
+#clear-all:hover {
+  background-color: #dc143c;
+  transform: translateY(-2px);
+}
